@@ -3,15 +3,15 @@ layout: page
 title: Ejercicios
 ---
 
-Los ejercicios se resuelven de a grupos de a dos integrantes y se comparten a través de Github Classroom.
+Los ejercicios se resuelven de a grupos de a dos integrantes y se comparten a través de Github.
 
 Si te llegas a quedar sin grupo por cualquier motivo en algun momento de la cursada (un compañero/a dejo la materia, por ejemplo), avisalo por la lista de correo!
 
 ## Dinámica
 
-Para la entrega de consignas y resoluciones de ejercicios utilizaremos GitHub Classroom y por lo tanto, git. Si no saben como utilizarlo puede ver nuetro taller explicativo junto con su <a href="{{ '/apuntes.html' | relative_url }}">apunte</a>.
+Para la entrega de consignas y resoluciones de ejercicios utilizaremos GitHub y por lo tanto, git. Si no saben como utilizarlo puede ver nuetro taller explicativo junto con su <a href="{{ '/apuntes.html' | relative_url }}">apunte</a>.
 
-Vamos a estar enviando un link para cada ejercicio en donde podran crear su repositorio asociado a sus padrones.
+Se les asignará un repositorio para la entrega de cada ejercicio, junto con su código base. Vamos a estar avisando a medida que estén disponibles.
 
 
 ## Fechas de Entrega <img alt="github icon" width="22px" src="https://icongr.am/fontawesome/calendar-times-o.svg?size=148&color=currentColor" />

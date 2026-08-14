@@ -4,7 +4,7 @@ layout: home
 
 Bienvenidos a Ingenieria de Software I - Curso Leveroni
 
-# 2026 - 1er Cuatrimestre
+# 2026 - 2do Cuatrimestre
 
 ## Cursada
 
