@@ -22,4 +22,7 @@ title: Apuntes
 
 ## Apunte teórico <img alt="github icon" width="20px" src="https://icongr.am/clarity/library.svg?size=128&color=currentColor" />
 
+- [01 Introducción a la materia](https://docs.google.com/presentation/d/1gxn4UOkSTwTZL-Idjlw_wlDfKWVuIrIfYT66oDB5tIg/edit?usp=sharing)
+- [01B Introducción a la ingeniería de Software](https://docs.google.com/presentation/d/1vbQi8YHNDJ-1WHMlQYraS0HppWYX3NxI0Ybyh4-InOw/edit?usp=sharing)
+
 <p class="text-muted">Esta sección se irá completando con el correr del cuatrimestre, a pedido de les alumnes.</p>
