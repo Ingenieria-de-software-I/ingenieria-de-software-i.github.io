@@ -8,7 +8,10 @@ title: Apuntes
 
 ## Presentaciones <img alt="github icon" width="20px" src="./assets/icons/presentacion.svg" />
 
-<p class="text-muted">Esta sección se irá completando con el correr del cuatrimestre, a pedido de les alumnes.</p>
+- [01 Introducción a la materia](https://docs.google.com/presentation/d/1gxn4UOkSTwTZL-Idjlw_wlDfKWVuIrIfYT66oDB5tIg/edit?usp=sharing)
+- [01B Introducción a la ingeniería de Software](https://docs.google.com/presentation/d/1vbQi8YHNDJ-1WHMlQYraS0HppWYX3NxI0Ybyh4-InOw/edit?usp=sharing)
+- [04 Historia de Smalltalk](https://docs.google.com/presentation/d/1qy4UPDPyfpsyz0riGeeSU07CrSxRusmMwWJ_yxHHqcY/edit?usp=sharing)
+- [06 Organización de conocimiento](https://docs.google.com/presentation/d/1tJvEvwzBYPQzoZIuT48iXhtxBtvodwp9713WZ_0IexU/edit?usp=sharing)
 
 ## Git <img alt="github icon" width="20px" src="https://icongr.am/devicon/git-plain.svg?size=148&color=currentColor" />
 
@@ -21,8 +24,5 @@ title: Apuntes
 <iframe width="360" height="215" src="https://www.youtube.com/embed/OgXfPAw2WoU" title="Taller de git" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Apunte teórico <img alt="github icon" width="20px" src="https://icongr.am/clarity/library.svg?size=128&color=currentColor" />
-
-- [01 Introducción a la materia](https://docs.google.com/presentation/d/1gxn4UOkSTwTZL-Idjlw_wlDfKWVuIrIfYT66oDB5tIg/edit?usp=sharing)
-- [01B Introducción a la ingeniería de Software](https://docs.google.com/presentation/d/1vbQi8YHNDJ-1WHMlQYraS0HppWYX3NxI0Ybyh4-InOw/edit?usp=sharing)
 
 <p class="text-muted">Esta sección se irá completando con el correr del cuatrimestre, a pedido de les alumnes.</p>
