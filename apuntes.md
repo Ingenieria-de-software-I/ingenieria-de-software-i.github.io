@@ -12,6 +12,9 @@ title: Apuntes
 - [01B Introducción a la ingeniería de Software](https://docs.google.com/presentation/d/1vbQi8YHNDJ-1WHMlQYraS0HppWYX3NxI0Ybyh4-InOw/edit?usp=sharing)
 - [04 Historia de Smalltalk](https://docs.google.com/presentation/d/1qy4UPDPyfpsyz0riGeeSU07CrSxRusmMwWJ_yxHHqcY/edit?usp=sharing)
 - [06 Organización de conocimiento](https://docs.google.com/presentation/d/1tJvEvwzBYPQzoZIuT48iXhtxBtvodwp9713WZ_0IexU/edit?usp=sharing)
+- [15 Intro a Patrones de diseño](https://docs.google.com/presentation/d/1fbvuxeJjNkbqGYXVSTvzuqrGhjv6YFJzlmlOCQbXC-I/edit?usp=sharing)
+- [19 Hacia el desarrollo de aplicaciones](https://docs.google.com/presentation/d/1Z09HLsWZchZtWQrv7tHM67W7w2ZkEuYJdz9PmpWjxYU/edit?usp=sharing)
+- [21 Objetos simuladores](https://docs.google.com/presentation/d/10cz9pXEZ85J2nqB9_c9_UoFqNfGDVCEdL9t0uVmaGUQ/edit?usp=sharing)
 
 ## Git <img alt="github icon" width="20px" src="https://icongr.am/devicon/git-plain.svg?size=148&color=currentColor" />
 
