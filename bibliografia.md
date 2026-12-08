@@ -3,7 +3,7 @@ layout: page
 title: Bibliografía
 ---
 
-## Libros  <img alt="github icon" width="22px" src="https://icongr.am/clarity/book.svg?size=148&color=currentColor" /> 
+## Libros  <img alt="book icon" width="22px" src="{{ '/assets/icons/book.svg' | relative_url }}" /> 
 
 - Modern Software Engineering ~ David Farley
 
@@ -23,7 +23,7 @@ title: Bibliografía
 
 - Design Patterns: Elements of Reusable Object-Oriented Software ~ The Gang of Four
 
-## Lecturas <img alt="github icon" width="22px" src="https://icongr.am/octicons/book.svg?size=128&color=currentColor" /> 
+## Lecturas <img alt="readings icon" width="22px" src="{{ '/assets/icons/book-open.svg' | relative_url }}" /> 
 
 - [Modern Software Engineering (Introduction)](assets/bibliografia/modern-software-engineering-intro.pdf) - [Traducción al Español](assets/bibliografia/Modern Software Engineering - En Español.pdf)
 
@@ -51,7 +51,7 @@ title: Bibliografía
 
 - [Extreme Programming - Principios y Practicas - Kent Beck](assets/bibliografia/xp-principles-and-practices.pdf)
 
-### Complementarias <img alt="github icon" width="22px" src="https://icongr.am/octicons/book.svg?size=128&color=currentColor" /> 
+### Complementarias <img alt="readings icon" width="22px" src="{{ '/assets/icons/book-open.svg' | relative_url }}" /> 
 
 - [Design Principles Behind Smalltalk ~ Daniel H. H. Ingalls](https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html) - [Traducción al Español](https://drive.google.com/file/d/1O6eT8gYyoJQzi09K8nqp22vkR8wfNKWH/view)
 
@@ -65,7 +65,7 @@ title: Bibliografía
 
 - [Null Object Pattern ~ Bobby Woolf](assets/bibliografia/null-object-pattern.pdf) - [Traducción al Español](assets/bibliografia/objeto-nulo-bobby-woolf.pdf)
 
-## Videos <img alt="github icon" width="22px" src="https://icongr.am/clarity/film-strip.svg?size=148&color=currentColor" /> 
+## Videos <img alt="video icon" width="22px" src="{{ '/assets/icons/film-strip.svg' | relative_url }}" /> 
 
 - [Bret Victor - Inventing on Principle](https://www.youtube.com/watch?v=8QiPFmIMxFc)
 

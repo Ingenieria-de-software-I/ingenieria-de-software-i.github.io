@@ -89,10 +89,10 @@ a:link {
       <h4>{{ docente.name }}</h4> 
       <h4><font COLOR="gray">{{ docente.cargo }}</font></h4>
       <a href="https://github.com/{{docente.github}}" target="_blank">
-        <img alt="github icon" width="22px" src="https://icongr.am/fontawesome/github.svg?size=128&color=7c7c7c" />
+        <img alt="github icon" width="22px" src="{{ '/assets/icons/github.svg' | relative_url }}" />
       </a>
       <a href="https://mail.google.com/mail/?view=cm&fs=1&to={{docente.email}}" target="_blank">
-        <img alt="email icon" width="22px" src="https://icongr.am/clarity/email.svg?size=128&color=7c7c7c" />
+        <img alt="email icon" width="22px" src="{{ '/assets/icons/email.svg' | relative_url }}" />
       </a>
     </div>
   </div>

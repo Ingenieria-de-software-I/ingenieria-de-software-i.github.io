@@ -14,7 +14,7 @@ Para la entrega de consignas y resoluciones de ejercicios utilizaremos GitHub y 
 Se les asignará un repositorio para la entrega de cada ejercicio, junto con su código base. Vamos a estar avisando a medida que estén disponibles.
 
 
-## Fechas de Entrega <img alt="github icon" width="22px" src="https://icongr.am/fontawesome/calendar-times-o.svg?size=148&color=currentColor" />
+## Fechas de Entrega <img alt="calendar icon" width="22px" src="{{ '/assets/icons/calendar-times.svg' | relative_url }}" />
 
 Las fechas de entrega figuran en el conograma de la materia. Todos los ejercicios deben entregarse **ANTES** del comienzo de la clase correspondiente. No serán aceptados trabajos entregados luego de esa hora, ya que veremos en esa clase la resolución del ejercicio.
 
