@@ -2,7 +2,7 @@
 layout: home
 ---
 
-Bienvenidos a Ingenieria de Software I - Curso Leveroni
+Bienvenidos a Ingeniería de Software I - Curso Leveroni
 
 # 2026 - 2do Cuatrimestre
 
@@ -10,7 +10,7 @@ Bienvenidos a Ingenieria de Software I - Curso Leveroni
 
 - La materia se cursa los Martes de 18 a 22 hrs y Viernes de 18 a 22 hrs. 
 
-- La materia no es dificil pero sí demandante en tiempo. Se presentaran ejercicios prácticamente todas las semanas, que es importante hacer en máquina en sus casas para poder estar apto para aprobar los parciales.
+- La materia no es difícil pero sí demandante en tiempo. Se presentarán ejercicios prácticamente todas las semanas, que es importante hacer en máquina en sus casas para poder estar apto para aprobar los parciales.
 
 - Salvo excepciones o eventos de fuerza mayor, las clases serán presenciales.
 
@@ -20,11 +20,11 @@ Bienvenidos a Ingenieria de Software I - Curso Leveroni
 
 - **Ejercicios grupales:** Durante la cursada hay ejercicios prácticos grupales, que se resuelven en grupos de a dos integrantes. La realización de los ejercicios no es obligatoria para aprobar la cursada, pero entregarlos ayuda a promocionar la materia y realizarlos es fundamental para comprender los temas vistos en clase.
 
-- **Participación en clase:** Durante la cursada se incentivará la participación en clase, tanto en debates que surgan a partir de lecturas propuestas por la cátedra como en las clases teóricas y prácticas de la materia. Participar ayuda a promocionar la materia.
+- **Participación en clase:** Durante la cursada se incentivará la participación en clase, tanto en debates que surjan a partir de lecturas propuestas por la cátedra como en las clases teóricas y prácticas de la materia. Participar ayuda a promocionar la materia.
 
 ## Criterio de Aprobación
 
-- Para aprobar la cursada es necesario aprobar el segundo parcial con con una nota mayor o igual a 4 (cuatro), o en su defecto, en algún recuperatorio.
+- Para aprobar la cursada es necesario aprobar el segundo parcial con una nota mayor o igual a 4 (cuatro), o en su defecto, en algún recuperatorio.
 
 - No es necesario entregar los ejercicios prácticos o aprobar el primer parcial. Sin embargo, es MUY recomendable hacerlos para poder estar preparados para aprobar el segundo parcial.
 
@@ -76,6 +76,6 @@ Siempre usar el **_Responder a todos_**.
 
 - Si tenés alguna sugerencia o crítica, sea de alguna clase en particular o de la materia en sí, dejala [acá](https://forms.gle/WgWQPYsmH7D9bR4W9)!
 
-  - Este buzon es de caracter anónimo y nos va a servir para mejorar clase a clase, en vez de esperar a que termine el cuatrimestre.
+  - Este buzón es de carácter anónimo y nos va a servir para mejorar clase a clase, en vez de esperar a que termine el cuatrimestre.
 
-- Si querés comunicarte con los docentes por algun problema en particular, podés envíar un mail a la <a href="mailto:fiuba-ingsoft1-doc@googlegroups.com">lista de docentes</a>.
+- Si querés comunicarte con los docentes por algún problema en particular, podés enviar un mail a la <a href="mailto:fiuba-ingsoft1-doc@googlegroups.com">lista de docentes</a>.

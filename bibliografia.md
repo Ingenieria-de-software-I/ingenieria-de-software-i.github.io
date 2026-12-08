@@ -49,7 +49,7 @@ title: Bibliografía
 
 - [Extreme Programming - Intro y Valores - Kent Beck](assets/bibliografia/xp-intro-and-values.pdf)
 
-- [Extreme Programming - Principios y Practicas - Kent Beck](assets/bibliografia/xp-principles-and-practices.pdf)
+- [Extreme Programming - Principios y Prácticas - Kent Beck](assets/bibliografia/xp-principles-and-practices.pdf)
 
 ### Complementarias <img alt="readings icon" width="22px" src="{{ '/assets/icons/book-open.svg' | relative_url }}" /> 
 

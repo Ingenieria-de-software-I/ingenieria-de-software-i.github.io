@@ -13,6 +13,6 @@ Esta sección contiene información para los alumnos de cuatrimestres anteriores
 
 
 
-Anteriormente dabamos la asignatura Algoritmos y Programación III :
+Anteriormente dábamos la asignatura Algoritmos y Programación III :
 
 [Página de Algoritmos y Programación III](https://algoritmos-iii.github.io/).
