@@ -41,8 +41,6 @@ title: Bibliografía
 
 - [Proxy Pattern ~ The Gang of Four](assets/bibliografia/Proxy.pdf) - [Traducción al Español](assets/bibliografia/Patron-Proxy-GoF.pdf)
 
-- [The design of everyday things ~ Donald Norman](assets/bibliografia/the-design-of-everyday-things.pdf) - [Traducción al Español](assets/bibliografia/la-psicologia-de-los-objetos-cotidianos.pdf)
-
 - [Programming as Theory Building ~ Peter Naur](assets/bibliografia/programming-as-theory-building.pdf) - [Traducción al Español](assets/bibliografia/la-programacion-como-construccion-de-teoria.pdf)
 
 - [No Silver Bullet ~ Frederick P. Brooks](assets/bibliografia/no-silver-bullet.pdf) - [Traducción al Español](https://gist.github.com/esparta/582e43af7b803e0aaf69)
@@ -52,6 +50,8 @@ title: Bibliografía
 - [Extreme Programming - Principios y Prácticas - Kent Beck](assets/bibliografia/xp-principles-and-practices.pdf)
 
 ### Complementarias <img alt="readings icon" width="22px" src="{{ '/assets/icons/book-open.svg' | relative_url }}" /> 
+
+- [The design of everyday things ~ Donald Norman](assets/bibliografia/the-design-of-everyday-things.pdf) - [Traducción al Español](assets/bibliografia/la-psicologia-de-los-objetos-cotidianos.pdf)
 
 - [Design Principles Behind Smalltalk ~ Daniel H. H. Ingalls](https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html) - [Traducción al Español](https://drive.google.com/file/d/1O6eT8gYyoJQzi09K8nqp22vkR8wfNKWH/view)
 
